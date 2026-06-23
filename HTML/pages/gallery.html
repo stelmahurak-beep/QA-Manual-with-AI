@@ -3,30 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <title>Gallery</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <h1>Галерея</h1>
+    <header id="top" class="site-header">
+        <h1 class="main-title">Галерея</h1>
 
-    <nav>
-        <a href="../index.html">Головна</a>
-        <a href="contact.html">Контакти</a>
-        <a href="gallery.html">Галерея</a>
-    </nav>
+        <nav class="navigation">
+            <a class="nav-link" href="../index.html">Головна</a>
+            <a class="nav-link" href="contact.html">Контакти</a>
+            <a class="nav-link" href="gallery.html">Галерея</a>
+        </nav>
+    </header>
 
-    <hr>
+    <main class="content">
+        <section id="gallery" class="section">
+            <h2 class="section-title">Мої фото</h2>
 
-    <h2>Мої фото</h2>
+            <p class="text">На цій сторінці знаходяться фотографії з папки photo.</p>
 
-    <p>На цій сторінці будуть фотографії, які знаходяться в папці photo.</p>
+            <div class="gallery">
+                <img class="gallery-photo" src="../photo/photo 111.jpg" alt="Фото 1">
+                <img class="gallery-photo" src="../photo/photo 222.jpg" alt="Фото 2">
+                <img class="gallery-photo" src="../photo/photo 333.jpg" alt="Фото 3">
+                <img class="gallery-photo" src="../photo/photo 444.jpg" alt="Фото 4">
+                <img class="gallery-photo" src="../photo/photo 555.jpg" alt="Фото 5">
+            </div>
+        </section>
+    </main>
 
-    <img src="../photo/photo 111.jpg" alt="Фото 1" width="300">
-    <br>
-    <img src="../photo/photo 222.jpg" alt="Фото 2" width="300">
-    <br>
-    <img src="../photo/photo 333.jpg" alt="Фото 3" width="300">
-    <br>
-    <img src="../photo/photo 444.jpg" alt="Фото 4" width="300">
-    <br>
-    <img src="../photo/photo 555.jpg" alt="Фото 5" width="300">
+    <footer class="site-footer">
+        <p>Сторінка галереї</p>
+    </footer>
 </body>
 </html>

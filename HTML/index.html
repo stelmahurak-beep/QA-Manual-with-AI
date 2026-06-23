@@ -3,39 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <title>About Yurko</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Про мене</h1>
+    <header id="top" class="site-header">
+        <h1 class="main-title">Про мене</h1>
 
-    <nav>
-        <a href="index.html">Головна</a>
-        <a href="pages/contact.html">Контакти</a>
-        <a href="pages/gallery.html">Галерея</a>
-    </nav>
+        <nav class="navigation">
+            <a class="nav-link" href="index.html">Головна</a>
+            <a class="nav-link" href="pages/contact.html">Контакти</a>
+            <a class="nav-link" href="pages/gallery.html">Галерея</a>
+        </nav>
+    </header>
 
-    <hr>
+    <main class="content">
+        <section id="intro" class="section">
+            <img class="main-photo" src="photo/photo 111.jpg" alt="Фото Юрка">
 
-    <img src="photo/photo 111.jpg" alt="Фото Юрка" width="300">
+            <h2 class="section-title">Коротка інформація</h2>
 
-    <h2>Коротка інформація</h2>
+            <p class="text">Мене звати Юрко. Я проживаю в місті Івано-Франківськ, на Прикарпатті.</p>
+            <p class="text">Сам я родом з Тернопільщини. Зараз навчаюся у сфері QA Manual with AI та роблю свій перший HTML-сайт зі стилями.</p>
+        </section>
 
-    <p>Мене звати Юрко. Я проживаю в місті Івано-Франківськ, на Прикарпатті.</p>
-    <p>Сам я родом з Тернопільщини. Зараз навчаюся у сфері QA Manual with AI та роблю свій перший HTML-сайт.</p>
+        <section id="skills" class="section">
+            <h2 class="section-title">Навички</h2>
 
-    <h2>Навички</h2>
+            <ul class="list">
+                <li>Можу з'їсти кілограмову шаурму так швидко, що оком не встигнеш кліпнути.</li>
+                <li>Вчуся працювати з HTML та CSS.</li>
+                <li>Маю терпіння і почуття гумору, що дуже допомагає у навчанні.</li>
+            </ul>
+        </section>
 
-    <ul>
-        <li>Можу з'їсти кілограмову шаурму так швидко, що оком не встигнеш кліпнути.</li>
-        <li>Вчуся працювати з HTML та створювати прості веб-сторінки.</li>
-        <li>Маю терпіння і почуття гумору, що дуже допомагає у навчанні.</li>
-    </ul>
+        <section id="fact" class="section">
+            <h2 class="section-title">Цікавий факт</h2>
 
-    <h2>Цікавий факт</h2>
+            <p class="text">Цікавий або не дуже цікавий факт про мене: я від народження заїка.</p>
+        </section>
 
-    <p>Цікавий або не дуже цікавий факт про мене: я від народження заїка.</p>
+        <section id="achievement" class="section">
+            <h2 class="section-title">Досягнення</h2>
 
-    <h2>Досягнення</h2>
+            <p class="text">Одне з моїх актуальних досягнень - пачка сухариків біля стола.</p>
+        </section>
+    </main>
 
-    <p>Одне з моїх актуальних досягнень — пачка сухариків біля стола.</p>
+    <footer class="site-footer">
+        <p>Сайт створив Юрко для домашньої роботи з HTML та CSS.</p>
+    </footer>
 </body>
 </html>
